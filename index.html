@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de propina</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Calculadora de propina</h1>
+        <p>Divide la cuenta de forma sencilla</p>
+    </header>
+
+    <Main>
+        <div id="datosCuenta">
+            <h2>Datos de la cuenta</h2>
+            <div id="formulario">
+            <label for="total" >Total de la cuenta ($)</label>
+            <br>
+            <input type="text" id="total" name="total" class="recuadro" placeholder="Ej. 450">
+            <br>
+            <label for="propina">Porcentaje de propina (%)</label>
+            <br>
+            <input type="text" name="propina" id="propina" class="recuadro" placeholder="Ej. 10">
+            <br>
+            <label for="personas">Numero de personas</label>
+            <br>
+            <input type="text" name="personas" id="personas" class="recuadro" placeholder="Ej. 3">
+            <br>
+            </div>
+            <button id="btn" onclick="calcularPropina()">Calcular</button>
+
+            <div id="bloqueResultados">
+            <p id="resultadoPropina">Aqui apareceran los resultados</p>
+            <p id="resultadoTotal"></p>
+            <p id="cantidadPorPersona"></p>
+            </div>
+
+            <div id="oferta" >Oferta!!</div>
+        </div>
+
+        
+
+        
+    </Main>
+
+    <script src="script.js"> </script>
+</body>
+</html>
