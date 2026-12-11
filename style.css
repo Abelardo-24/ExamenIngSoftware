@@ -20,7 +20,92 @@ body{
     flex-direction: column;
     position: relative;
     padding: 20px;
+    margin: 10px;*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header{
+    background-color: rgb(9, 77, 54);
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
     margin: 10px;
+    border-radius: 15px;
+}
+body{
+    background-color: rgb(168, 243, 218);
+}
+
+#datosCuenta{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding: 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: aliceblue;
+    color: rgb(5, 39, 39);
+    justify-content: center;
+    font-weight: bold;
+    width: auto;
+    height: auto;
+}
+
+#bloqueResultados{
+    background-color: aquamarine;
+    color: rgb(5, 39, 39);
+    border: 0px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+}
+
+.recuadro{
+    
+    width: 100%;
+    max-width: 1700px;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 2px solid #b8d8ce;
+    font-size: 16px;
+    margin: 6px 0 16px 0;
+    
+}
+label{
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+#formulario{
+    padding: 10px;
+    margin: 0px;
+
+}
+#btn{
+    border: 0px;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px;
+    background-color: rgb(8, 95, 95) ;
+    font-weight: bold;
+    color: white;
+
+}
+
+#oferta{
+    position: absolute;
+    background-color: rgb(238, 4, 4);
+    color: white;
+    border-radius: 100px;
+    padding: 20px;
+     top: 8px;
+  right: 16px;
+}
+
     border: none;
     border-radius: 10px;
     background-color: aliceblue;
