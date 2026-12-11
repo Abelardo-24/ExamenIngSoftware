@@ -1,7 +1,6 @@
-function propinita(total,porcentaje,personas){
-
-    let porcentajeEnValor= (porcentaje/100)*total;
-    let resultado = (total + porcentajeEnValor)/personas;
+function propinita(total,propina){
+    const propinitota= Number(propina);
+    let resultado = (1+(propinitota/100))*total;
     return resultado;
     
 }
@@ -9,30 +8,31 @@ function propinita(total,porcentaje,personas){
 function calcularPropina(){
 
     let totalCuenta = document.getElementById("total").value;
-    let propinaCuenta = document.getElementById("propina").value;
+    let propinaCuenta = Number(document.getElementById("propina").value);
     let personasCuenta= document.getElementById("personas").value;
 
     console.log(totalCuenta);
     console.log(propinaCuenta);
     console.log(personasCuenta);
     
-    /*
-    if(document.getElementById("total").value== ""|| document.getElementById("personas").value== ""||
-     document.getElementById("propina").value == "" || total <= 0 || propina < 0 || personas < 0 ){
-        document.getElementById("resultadoPropina").innerHTML("Datos invalidos");
-        document.getElementById("resultadoTotal").innerHTML("");
-        document.getElementById("cantidadPorPersona").innerHTML("");
+    
+    if(document.getElementById("total").value == "" || document.getElementById("personas").value== ""
+    || document.getElementById("propina").value == "" || totalCuenta <= 0 || personasCuenta <= 0 || propinaCuenta < 0){
+        document.getElementById("resultadoPropina").innerHTML= "<p>Datos invalidos</p>";
+        document.getElementById("resultadoTotal").innerHTML= "";
+        document.getElementById("cantidadPorPersona").innerHTML= "";
         return;
      }
 
-     let cantidadPorPersonaCuenta= propinita(totalCuenta,propinaCuenta,personasCuenta);
-     let cuentaTotal= cantidadPorPersonaCuenta*personasCuenta;
+     const cuentaTotal= propinita(totalCuenta,propinaCuenta);
+     console.log(cuentaTotal);
+     let totalPorPersona= cuentaTotal/personasCuenta;
      let propinaFinal= cuentaTotal-totalCuenta;
 
-        document.getElementById("resultadoPropina").innerHTML("Propina: "+propinaFinal);
-        document.getElementById("resultadoTotal").innerHTML("Cuenta total: "+cuentaTotal);
-        document.getElementById("cantidadPorPersona").innerHTML("Cantidad por persona: "+cantidadPorPersonaCuenta);
- */
+        document.getElementById("resultadoPropina").innerHTML= "Propina: "+propinaFinal.toFixed(2);
+        document.getElementById("resultadoTotal").innerHTML= "Cuenta total: "+cuentaTotal.toFixed(2);
+        document.getElementById("cantidadPorPersona").innerHTML= "Cantidad por persona: "+totalPorPersona.toFixed(2);
+ 
 
 
 }
